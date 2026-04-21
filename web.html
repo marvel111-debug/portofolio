@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- File CSS (dikerjakan Anggota 2) -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     PROGRESS BAR SCROLL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+<div id="progress-scroll"></div>
+
+<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     TOMBOL KEMBALI KE ATAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+<button id="ke-atas" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Ke atas">↑</button>
+
+
+<!-- ════════════════════════════════════
+     NAVBAR — NAVIGASI ATAS
+════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-nama">Portofolio<span></span></div>
+
+  <ul class="nav-menu">
+    <li><a href="#home"     class="aktif" onclick="return klikNav(this,'home')">Home</a></li>
+    <li><a href="#about"    onclick="return klikNav(this,'about')">About</a></li>
+    <li><a href="#skills"   onclick="return klikNav(this,'skills')">Skills</a></li>
+    <li><a href="#projects" onclick="return klikNav(this,'projects')">Projects</a></li>
+    <li><a href="#contact"  onclick="return klikNav(this,'contact')">Contact</a></li>
+  </ul>
+
+  <!-- Hamburger untuk HP -->
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+<!-- Menu Mobile -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home"     onclick="tutupMenu();gulirKe('home')">Home</a>
+  <a href="#about"    onclick="tutupMenu();gulirKe('about')">About</a>
+  <a href="#skills"   onclick="tutupMenu();gulirKe('skills')">Skills</a>
+  <a href="#projects" onclick="tutupMenu();gulirKe('projects')">Projects</a>
+  <a href="#contact"  onclick="tutupMenu();gulirKe('contact')">Contact</a>
+</div>
+
+
+<!-- ════════════════════════════════════
+     SECTION 1 — HOME (BERANDA)
+════════════════════════════════════ -->
+<section id="home">
+  <div class="wrapper">
+    <div class="home-inner">
+
+      <!-- Teks kiri -->
+      <div class="home-teks">
+        <div class="home-badge reveal">✦ &nbsp; Portofolio Website</div>
+        <h1 class="home-judul reveal delay-1">
+          Halo, Kami<br/>
+          <span class="nama">Dari Kelompok 8</span>
+        </h1>
+        <p class="home-desc reveal delay-2">
+         Kelompok yang bersemangat belajar teknologi web.
+          Suka membangun hal-hal keren dengan HTML, CSS, dan JavaScript.
+        </p>
+        <div class="home-actions reveal delay-3">
+          <button class="tombol tombol-kuning" onclick="gulirKe('projects')">Lihat Projects ↓</button>
+          <button class="tombol tombol-outline" onclick="gulirKe('about')">Tentang Saya</button>
+        </div>
+      </div>
+
+      <!-- Kartu kanan -->
+      <div class="reveal delay-2">
+        <div class="hero-kartu">
+          <div class="hero-foto">👨‍💻</div>
+          <h3>kelompok 8</h3>
+          <p>Web Developer &amp; Designer</p>
+          <div class="hero-stat">
+            <div><div class="angka">5+</div><div class="lbl">Projects</div></div>
+            <div><div class="angka">3</div><div class="lbl">Anggota</div></div>
+            <div><div class="angka">💯</div><div class="lbl">Semangat</div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════
+     SECTION 2 — ABOUT ME (TENTANG SAYA)
+════════════════════════════════════ -->
+
+<!--farhan-->
+<section id="about">
+  <div class="wrapper">
+    <div class="about-layout">
+
+      <!-- Foto -->
+      <div class="about-foto-wrap reveal">
+        <div class="about-foto">🧑‍🎓</div>
+        <div class="about-nama">farhan ali</div>
+        <div class="about-role">Siswa · desain ui/ux</div>
+      </div>
+
+      <!-- Teks -->
+      <div class="about-teks reveal delay-1">
+        <div class="label-section">Tentang Saya</div>
+        <h2 class="judul-section">Siapa Saya?</h2>
+        <div class="garis"></div>
+        <p>
+          Halo! Nama saya <strong>farhan ali</strong>, Halo, Saya Farhan Seorang Pelajar dari Jurusan RPL, Saya disini masuk Jurusan RPL karena tertarik dengan pembuatan website dan desain pada Website, sehingga saya pada tugas kali ini jadi Desain UI/UX, Untuk Pemrograman Web saya masih belum sepenuhnya memahami Kode HTML, CSS, dan JS secara keselurahan
+        <p>
+          Saya percaya bahwa belajar adalah proses yang tidak pernah berhenti.
+          Proyek portofolio ini adalah salah satu langkah saya untuk menerapkan
+          ilmu yang sudah dipelajari.
+        </p>
+        <div class="about-info">
+          <div class="info-item">
+            <div class="kunci">Nama</div>
+            <div class="nilai">farhan ali</div>
+          </div>
+          <div class="info-item">
+            <div class="kunci">Status</div>
+            <div class="nilai">Siswa Aktif</div>
+          </div>
+          <div class="info-item">
+            <div class="kunci">Sekolah</div>
+            <div class="nilai">SMKN 2 Kota Mojokerto</div>
+          </div>
+          <div class="info-item">
+            <div class="kunci">Ketersediaan</div>
+            <div class="nilai">Open for project ✓</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrapper">
+    <div class="label-section reveal">Keahlian</div>
+    <h2 class="judul-section reveal delay-1">Keterampilan Saya</h2>
+    <div class="garis reveal delay-1"></div>
+    <p class="sub-section reveal delay-2">Keterampilan yang saya pelajari dan kembangkan selama proses belajar.</p>
+
+    <div class="skills-grid" id="skillGrid">
+
+      <!-- Kolom kiri -->
+      <div class="skill-kategori reveal delay-1">
+        <h4>🌐 Frontend</h4>
+        <div class="skill-item">
+          <div class="skill-top"><span>HTML</span><span class="skill-persen">90%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="90"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>CSS</span><span class="skill-persen">82%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="82"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>JavaScript</span><span class="skill-persen">70%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="70"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>Responsive Design</span><span class="skill-persen">75%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="75"></div></div>
+        </div>
+      </div>
+
+      <!-- Kolom kanan -->
+      <div class="skill-kategori reveal delay-2">
+        <h4>🎨 Desain &amp; Tools</h4>
+        <div class="skill-item">
+          <div class="skill-top"><span>Figma / Wireframe</span><span class="skill-persen">78%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="78"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>UI/UX Design</span><span class="skill-persen">72%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="72"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>Git &amp; Version Control</span><span class="skill-persen">60%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="60"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>Problem Solving</span><span class="skill-persen">85%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="85"></div></div>
+        </div>
+      </div>
+
+    </div>
+
+
+    <div class="proyek-grid" id="proyekGrid">
+
+      <div class="proyek-card reveal delay-1" data-kat="web">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#0f2942,#1a4f8a);">
+          🌐 <span class="proyek-cat-badge">Web</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2024</div>
+          <div class="proyek-judul">Website Portofolio</div>
+          <div class="proyek-desc">Website portofolio pribadi yang dibuat menggunakan HTML, CSS, dan JavaScript murni.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Website Portofolio')">Demo ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Website Portofolio')">Kode ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proyek-card reveal delay-2" data-kat="web">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#0a2a1a,#0e5c2e);">
+          🛒 <span class="proyek-cat-badge">Web</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2024</div>
+          <div class="proyek-judul">Landing Page Toko Online</div>
+          <div class="proyek-desc">Halaman depan toko online sederhana dengan tampilan produk dan tombol beli.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JS</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Landing Page Toko Online')">Demo ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Landing Page Toko Online')">Kode ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proyek-card reveal delay-3" data-kat="desain">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#2a1a0a,#7a3e10);">
+          🎨 <span class="proyek-cat-badge">Desain</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2023</div>
+          <div class="proyek-judul">Desain UI Aplikasi</div>
+          <div class="proyek-desc">Mockup desain antarmuka aplikasi mobile menggunakan Figma.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">Figma</span>
+            <span class="stack-tag">UI/UX</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Desain UI Aplikasi')">Preview ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Desain UI Aplikasi')">Figma ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proyek-card reveal delay-1" data-kat="web">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#1a0a2a,#4a1a7a);">
+          📰 <span class="proyek-cat-badge">Web</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2023</div>
+          <div class="proyek-judul">Blog Sederhana</div>
+          <div class="proyek-desc">Website blog dengan halaman artikel dan tampilan rapi menggunakan CSS Flexbox.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Blog Sederhana')">Demo ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Blog Sederhana')">Kode ↗</button>
+          </div>
+        </div>
+      </div>
+
+      
+
+      <div class="proyek-card reveal delay-3" data-kat="desain">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#0a1a1a,#0a4a4a);">
+          📊 <span class="proyek-cat-badge">Desain</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2023</div>
+          <div class="proyek-judul">Infografis Data</div>
+          <div class="proyek-desc">Desain infografis visual untuk menampilkan data statistik kelas secara menarik.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">Figma</span>
+            <span class="stack-tag">Desain Grafis</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Infografis Data')">Preview ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Infografis Data')">File ↗</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- Badge keahlian -->
+    <div class="badge-wrap reveal delay-2">
+      <span class="badge">HTML5</span>
+      <span class="badge">CSS3</span>
+      <span class="badge">JavaScript</span>
+      <span class="badge">Flexbox</span>
+      <span class="badge">CSS Grid</span>
+      <span class="badge">Figma</span>
+      <span class="badge">Responsive</span>
+      <span class="badge">Git</span>
+      <span class="badge">VS Code</span>
+    </div>
+  </div>
+</section>
+
+<!--ku-->
+<section id="about">
+  <div class="wrapper">
+    <div class="about-layout">
+
+      <!-- Foto -->
+      <div class="about-foto-wrap reveal">
+        <div class="about-foto">🧑‍🎓</div>
+        <div class="about-nama">marvel</div>
+        <div class="about-role">Siswa · front end</div>
+      </div>
+
+      <!-- Teks -->
+      <div class="about-teks reveal delay-1">
+        <div class="label-section">Tentang Saya</div>
+        <h2 class="judul-section">Siapa Saya?</h2>
+        <div class="garis"></div>
+        <p>
+          Halo! Nama saya <strong>Marvel</strong>, seorang siswa yang sedang
+          belajar pengembangan web. Saya memiliki ketertarikan besar pada dunia teknologi,
+          khususnya dalam membangun antarmuka website yang menarik dan fungsional.
+          di tugas kali ini saya menjadi front end yang memegang kendali penuh atas web portofolio ini
+        </p>
+        <p>
+          Saya percaya bahwa belajar adalah proses yang tidak pernah berhenti.
+          Proyek portofolio ini adalah salah satu langkah saya untuk menerapkan
+          ilmu yang sudah dipelajari.
+        </p>
+        <div class="about-info">
+          <div class="info-item">
+            <div class="kunci">Nama</div>
+            <div class="nilai">Muhammad Marvel A.P</div>
+          </div>
+          <div class="info-item">
+            <div class="kunci">Status</div>
+            <div class="nilai">Siswa Aktif</div>
+          </div>
+          <div class="info-item">
+            <div class="kunci">Sekolah</div>
+            <div class="nilai">SMKN 2 Kota Mojokerto</div>
+          </div>
+          <div class="info-item">
+            <div class="kunci">Ketersediaan</div>
+            <div class="nilai">Open for project ✓</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="skills">
+  <div class="wrapper">
+    <div class="label-section reveal">Keahlian</div>
+    <h2 class="judul-section reveal delay-1">Keterampilan Saya</h2>
+    <div class="garis reveal delay-1"></div>
+    <p class="sub-section reveal delay-2">Keterampilan yang saya pelajari dan kembangkan selama proses belajar.</p>
+
+    <div class="skills-grid" id="skillGrid">
+
+      <!-- Kolom kiri -->
+      <div class="skill-kategori reveal delay-1">
+        <h4>🌐 Frontend</h4>
+        <div class="skill-item">
+          <div class="skill-top"><span>HTML</span><span class="skill-persen">85%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>CSS</span><span class="skill-persen">80%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="82"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>JavaScript</span><span class="skill-persen">70%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="70"></div></div>
+        </div>
+        
+      </div>
+
+      <!-- Kolom kanan -->
+      <div class="skill-kategori reveal delay-2">
+        <h4>🎨 Desain &amp; Tools</h4>
+        <div class="skill-item">
+          <div class="skill-top"><span>Figma / Wireframe</span><span class="skill-persen">78%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="78"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>UI/UX Design</span><span class="skill-persen">72%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="72"></div></div>
+        </div>
+        
+
+    </div>
+
+    <!-- Badge keahlian -->
+    <div class="badge-wrap reveal delay-2">
+      <span class="badge">HTML5</span>
+      <span class="badge">CSS3</span>
+      <span class="badge">JavaScript</span>
+      <span class="badge">Flexbox</span>
+      <span class="badge">CSS Grid</span>
+      <span class="badge">Figma</span>
+      <span class="badge">Responsive</span>
+      <span class="badge">Git</span>
+      <span class="badge">VS Code</span>
+    </div>
+  </div>
+</section>
+
+
+<div class="proyek-grid" id="proyekGrid">
+
+      <div class="proyek-card reveal delay-1" data-kat="web">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#0f2942,#1a4f8a);">
+          🌐 <span class="proyek-cat-badge">Web</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2026</div>
+          <div class="proyek-judul">Website Portofolio</div>
+          <div class="proyek-desc">Website portofolio pribadi yang dibuat menggunakan HTML, CSS, dan JavaScript murni.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Website Portofolio')">Demo ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Website Portofolio')">Kode ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proyek-card reveal delay-2" data-kat="web">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#0a2a1a,#0e5c2e);">
+          🛒 <span class="proyek-cat-badge">Web</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2026</div>
+          <div class="proyek-judul">Landing Page Toko Online</div>
+          <div class="proyek-desc">Halaman depan toko online sederhana dengan tampilan produk dan tombol beli.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JS</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Landing Page Toko Online')">Demo ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Landing Page Toko Online')">Kode ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proyek-card reveal delay-3" data-kat="desain">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#2a1a0a,#7a3e10);">
+          🎨 <span class="proyek-cat-badge">Desain</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2023</div>
+          <div class="proyek-judul">Desain UI Aplikasi</div>
+          <div class="proyek-desc">Mockup desain antarmuka aplikasi mobile menggunakan Figma.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">Figma</span>
+            <span class="stack-tag">UI/UX</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Desain UI Aplikasi')">Preview ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Desain UI Aplikasi')">Figma ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proyek-card reveal delay-1" data-kat="web">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#1a0a2a,#4a1a7a);">
+          📰 <span class="proyek-cat-badge">Web</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2023</div>
+          <div class="proyek-judul">Blog Sederhana</div>
+          <div class="proyek-desc">Website blog dengan halaman artikel dan tampilan rapi menggunakan CSS Flexbox.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Blog Sederhana')">Demo ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Blog Sederhana')">Kode ↗</button>
+          </div>
+        </div>
+      </div>
+
+      
+        
+      
+
+    </div>
+  </div>
+</section>
+
+
+<!-- binteng-->
+<section id="about">
+  <div class="wrapper">
+    <div class="about-layout">
+
+      <!-- Foto -->
+      <div class="about-foto-wrap reveal">
+        <div class="about-foto">🧑‍🎓</div>
+        <div class="about-nama">fiqih assadulloh </div>
+        <div class="about-role">Siswa · project manager</div>
+      </div>
+
+      <!-- Teks -->
+      <div class="about-teks reveal delay-1">
+        <div class="label-section">Tentang Saya</div>
+        <h2 class="judul-section">Siapa Saya?</h2>
+        <div class="garis"></div>
+        <p>
+          Halo! Nama saya <strong>fiqih</strong>, seorang siswa yang sedang
+          belajar pengembangan web. Saya memiliki ketertarikan besar pada dunia teknologi,
+          khususnya dalam membangun antarmuka website yang menarik dan fungsional.
+        </p>
+        <p>
+          Saya percaya bahwa belajar adalah proses yang tidak pernah berhenti.
+          Proyek portofolio ini adalah salah satu langkah saya untuk menerapkan
+          ilmu yang sudah dipelajari.
+        </p>
+        <div class="about-info">
+          <div class="info-item">
+            <div class="kunci">Nama</div>
+            <div class="nilai">fiqih asadulloh</div>
+          </div>
+          <div class="info-item">
+            <div class="kunci">Status</div>
+            <div class="nilai">Siswa Aktif</div>
+          </div>
+          <div class="info-item">
+            <div class="kunci">Sekolah</div>
+            <div class="nilai">SMKN 2 Kota Mojokerto</div>
+          </div>
+          <div class="info-item">
+            <div class="kunci">Ketersediaan</div>
+            <div class="nilai">Open for project ✓</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════
+     SECTION 3 — SKILLS (KETERAMPILAN)
+════════════════════════════════════ -->
+<section id="skills">
+  <div class="wrapper">
+    <div class="label-section reveal">Keahlian</div>
+    <h2 class="judul-section reveal delay-1">Keterampilan Saya</h2>
+    <div class="garis reveal delay-1"></div>
+    <p class="sub-section reveal delay-2">Keterampilan yang saya pelajari dan kembangkan selama proses belajar.</p>
+
+    <div class="skills-grid" id="skillGrid">
+
+      <!-- Kolom kiri -->
+      <div class="skill-kategori reveal delay-1">
+        <h4>🌐 Frontend</h4>
+        <div class="skill-item">
+          <div class="skill-top"><span>HTML</span><span class="skill-persen">75%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="90"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>CSS</span><span class="skill-persen">65%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="82"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>JavaScript</span><span class="skill-persen">70%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="70"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>Responsive Design</span><span class="skill-persen">85%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="75"></div></div>
+        </div>
+      </div>
+
+      <!-- Kolom kanan -->
+      <div class="skill-kategori reveal delay-2">
+        <h4>🎨 Desain &amp; Tools</h4>
+        <div class="skill-item">
+          <div class="skill-top"><span>Figma / Wireframe</span><span class="skill-persen">80%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="78"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>UI/UX Design</span><span class="skill-persen">75%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="72"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>Git &amp; Version Control</span><span class="skill-persen">62%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="60"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-top"><span>Problem Solving</span><span class="skill-persen">80%</span></div>
+          <div class="skill-track"><div class="skill-isi" data-lebar="85"></div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Badge keahlian -->
+    <div class="badge-wrap reveal delay-2">
+      <span class="badge">HTML5</span>
+      <span class="badge">CSS3</span>
+      <span class="badge">JavaScript</span>
+      <span class="badge">Flexbox</span>
+      <span class="badge">CSS Grid</span>
+      <span class="badge">Figma</span>
+      <span class="badge">Responsive</span>
+      <span class="badge">Git</span>
+      <span class="badge">VS Code</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════
+     SECTION 4 — PROJECTS (KARYA)
+════════════════════════════════════ -->
+<section id="projects">
+  <div class="wrapper">
+    <div class="label-section reveal">Karya</div>
+    <h2 class="judul-section reveal delay-1">Projects Saya</h2>
+    <div class="garis reveal delay-1"></div>
+
+    <!-- Tombol filter -->
+    <div class="filter-row reveal delay-2">
+      <button class="filter-btn aktif" onclick="filterProyek(this,'semua')">Semua</button>
+      <button class="filter-btn" onclick="filterProyek(this,'web')">Web</button>
+      <button class="filter-btn" onclick="filterProyek(this,'desain')">Desain</button>
+      <button class="filter-btn" onclick="filterProyek(this,'lainnya')">Lainnya</button>
+    </div>
+
+    <!-- Grid kartu proyek -->
+    <div class="proyek-grid" id="proyekGrid">
+
+      <div class="proyek-card reveal delay-1" data-kat="web">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#0f2942,#1a4f8a);">
+          🌐 <span class="proyek-cat-badge">Web</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2024</div>
+          <div class="proyek-judul">Website Portofolio</div>
+          <div class="proyek-desc">Website portofolio pribadi yang dibuat menggunakan HTML, CSS, dan JavaScript murni.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Website Portofolio')">Demo ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Website Portofolio')">Kode ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proyek-card reveal delay-2" data-kat="web">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#0a2a1a,#0e5c2e);">
+          🛒 <span class="proyek-cat-badge">Web</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2024</div>
+          <div class="proyek-judul">Landing Page Toko Online</div>
+          <div class="proyek-desc">Halaman depan toko online sederhana dengan tampilan produk dan tombol beli.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JS</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Landing Page Toko Online')">Demo ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Landing Page Toko Online')">Kode ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="proyek-card reveal delay-3" data-kat="desain">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#2a1a0a,#7a3e10);">
+          🎨 <span class="proyek-cat-badge">Desain</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2023</div>
+          <div class="proyek-judul">Desain UI Aplikasi</div>
+          <div class="proyek-desc">Mockup desain antarmuka aplikasi mobile menggunakan Figma.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">Figma</span>
+            <span class="stack-tag">UI/UX</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Desain UI Aplikasi')">Preview ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Desain UI Aplikasi')">Figma ↗</button>
+          </div>
+        </div>
+      </div>
+
+      
+      
+
+    </div>
+  </div>
+</section>
+
+
+<div class="proyek-grid" id="proyekGrid">
+
+      <div class="proyek-card reveal delay-1" data-kat="web">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#0f2942,#1a4f8a);">
+          🌐 <span class="proyek-cat-badge">Web</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2024</div>
+          <div class="proyek-judul">Website Portofolio</div>
+          <div class="proyek-desc">Website portofolio pribadi yang dibuat menggunakan HTML, CSS, dan JavaScript murni.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Website Portofolio')">Demo ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Website Portofolio')">Kode ↗</button>
+          </div>
+        </div>
+      </div>
+
+      
+
+      <div class="proyek-card reveal delay-3" data-kat="desain">
+        <div class="proyek-gambar" style="background:linear-gradient(135deg,#2a1a0a,#7a3e10);">
+          🎨 <span class="proyek-cat-badge">Desain</span>
+        </div>
+        <div class="proyek-body">
+          <div class="proyek-tahun">2023</div>
+          <div class="proyek-judul">Desain UI Aplikasi</div>
+          <div class="proyek-desc">Mockup desain antarmuka aplikasi mobile menggunakan Figma.</div>
+          <div class="proyek-stack">
+            <span class="stack-tag">Figma</span>
+            <span class="stack-tag">UI/UX</span>
+          </div>
+          <div class="proyek-links">
+            <button class="link-btn demo" onclick="klikDemo('Desain UI Aplikasi')">Preview ↗</button>
+            <button class="link-btn kode" onclick="klikKode('Desain UI Aplikasi')">Figma ↗</button>
+          </div>
+        </div>
+      </div>
+
+    
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ════════════════════════════════════
+     SECTION 5 — CONTACT (KONTAK)
+════════════════════════════════════ -->
+<section id="contact">
+  <div class="wrapper">
+    <div class="label-section reveal">Kontak</div>
+    <h2 class="judul-section reveal delay-1">Hubungi kami</h2>
+    <div class="garis reveal delay-1"></div>
+    <p class="sub-section reveal delay-2" style="margin-bottom:48px;">
+      Punya pertanyaan atau ingin berkolaborasi? Kirim pesan dan saya akan segera merespons!
+    </p>
+
+    <div class="contact-layout">
+
+      <!-- Info kontak -->
+      <div class="reveal delay-1">
+        <div class="kontak-item">
+          <div class="kontak-ikon">✉️</div>
+          <div>
+            <div class="kontak-lbl">Email</div>
+            <div class="kontak-val">kelompok8@email.com</div>
+          </div>
+        </div>
+        <div class="kontak-item">
+          <div class="kontak-ikon">📍</div>
+          <div>
+            <div class="kontak-lbl">Lokasi</div>
+            <div class="kontak-val">Kota Mojokerto Indonesia</div>
+          </div>
+        </div>
+        <div class="kontak-item">
+          <div class="kontak-ikon">🏫</div>
+          <div>
+            <div class="kontak-lbl">Sekolah</div>
+            <div class="kontak-val">SMKN 2 Kota Mojokerto</div>
+          </div>
+        </div>
+        <div class="sosial-row">
+          <button class="sos-btn" onclick="alert('Membuka LinkedIn...')">in</button>
+          <button class="sos-btn" onclick="alert('Membuka GitHub...')">GH</button>
+          <button class="sos-btn" onclick="alert('Membuka Instagram...')">IG</button>
+        </div>
+      </div>
+
+      <!-- Form kontak -->
+      <div class="form-kontak reveal delay-2">
+        <div class="form-baris">
+          <div class="form-grup">
+            <label class="form-label">Nama *</label>
+            <input class="form-input" type="text" id="inp-nama" placeholder="Nama kamu"/>
+          </div>
+          <div class="form-grup">
+            <label class="form-label">Email *</label>
+            <input class="form-input" type="email" id="inp-email" placeholder="email@contoh.com"/>
+          </div>
+        </div>
+        <div class="form-grup">
+          <label class="form-label">Subjek</label>
+          <input class="form-input" type="text" id="inp-subjek" placeholder="Topik pesan kamu"/>
+        </div>
+        <div class="form-grup">
+          <label class="form-label">Pesan *</label>
+          <textarea class="form-textarea" id="inp-pesan" placeholder="Tulis pesanmu di sini..."></textarea>
+        </div>
+        <div class="status-pesan" id="statusPesan"></div>
+        <button class="tombol-kirim" id="btnKirim" onclick="kirimPesan()">
+          <span id="teksKirim">Kirim Pesan ✉</span>
+          <div class="putar" id="putarAnim"></div>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════
+     FOOTER
+════════════════════════════════════ -->
+<footer>
+  <div class="footer-nama">Porto<span>.</span>Saya</div>
+  <div class="footer-copy">© 2026 kelompok 8· Proyek Akhir Web</div>
+  <div class="footer-link">
+    <a href="#home"     onclick="return gulirKe('home')">Home</a>
+    <a href="#projects" onclick="return gulirKe('projects')">Projects</a>
+    <a href="#contact"  onclick="return gulirKe('contact')">Kontak</a>
+  </div>
+</footer>
+
+
+<!-- File JS (dikerjakan Anggota 3) -->
+<script src="script.js"></script>
+
+</body>
+</html>
